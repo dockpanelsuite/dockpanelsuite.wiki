@@ -2,6 +2,6 @@ Welcome to the DockPanel Suite wiki!
 
 **[History](https://github.com/dockpanelsuite/dockpanelsuite/wiki/History)**
 
-**[Guides](https://github.com/dockpanelsuite/dockpanelsuite/wiki/Guides)**
+**[Knowledge Base](https://github.com/dockpanelsuite/dockpanelsuite/wiki/Knowledge-Base)**
 
 **[Maintainers](https://github.com/dockpanelsuite/dockpanelsuite/wiki/Maintainers)**
