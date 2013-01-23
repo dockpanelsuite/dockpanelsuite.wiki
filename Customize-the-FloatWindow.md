@@ -41,3 +41,9 @@ Lastly, provide the new factory to the `DockPanel`.
 ```csharp
     _dockPanel.Extender.FloatWindowFactory = new CustomFloatWindowFactory();
 ```
+
+To enable Alt+Tab between your undocked forms and your main form add this to your CustomFloatWindow constructors:
+```csharp
+    ShowInTaskbar = true;
+    Owner = null;
+```
