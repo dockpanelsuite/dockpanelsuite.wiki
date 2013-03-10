@@ -41,9 +41,17 @@ Lastly, provide the new factory to the `DockPanel`.
 ```csharp
     _dockPanel.Extender.FloatWindowFactory = new CustomFloatWindowFactory();
 ```
+## Additional Tricks
 
+### Alt+Tab Support
 To enable Alt+Tab between your undocked forms and your main form add this to your CustomFloatWindow constructors:
 ```csharp
     ShowInTaskbar = true;
     Owner = null;
+```
+
+### Change Double Click Behavior
+By default, when a float window's title bar is double clicked it is redocked into the `DockPanel`.  This behavior can be disabled (and allow the Windows default behavior of maximizing/restoring the window) by setting the following property in your CustomFloatWindow constructor:
+```csharp
+    DoubleClickTitleBarToDock = false;
 ```
