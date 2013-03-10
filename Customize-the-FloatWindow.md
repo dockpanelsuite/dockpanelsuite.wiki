@@ -55,3 +55,4 @@ By default, when a float window's title bar is double clicked it is redocked int
 ```csharp
     DoubleClickTitleBarToDock = false;
 ```
+(property available starting with v2.8)
