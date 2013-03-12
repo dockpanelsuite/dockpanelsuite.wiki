@@ -1,4 +1,7 @@
-
 Recipes for common tasks!
 
-1. **[Customize the FloatWindow](https://github.com/dockpanelsuite/dockpanelsuite/wiki/Customize-the-FloatWindow)** - Make it maximizable!
+## Library Control Customization
+
+1. **[DockContent](https://github.com/dockpanelsuite/dockpanelsuite/wiki/DockContent)** - Prevent the tab from being closed.
+2. **[FloatWindow](https://github.com/dockpanelsuite/dockpanelsuite/wiki/FloatWindow)** - Make it maximizable!
+
