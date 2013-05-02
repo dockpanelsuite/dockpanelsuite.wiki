@@ -18,4 +18,6 @@ A lot of contributors/maintainers have participated in this project.
 
 [Daniel Krebser](https://sourceforge.net/users/kreda/) Winkel, Switzerland
 
+[Kamen Avramov](http://www.codeplex.com/site/users/view/KamenTurboto)
+
 There are many other people who submitted patches to this project. Cannot list their names here, but a big thank you to them all.
