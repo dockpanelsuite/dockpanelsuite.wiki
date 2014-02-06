@@ -20,4 +20,6 @@ A lot of contributors/maintainers have participated in this project.
 
 [Kamen Avramov](http://www.codeplex.com/site/users/view/KamenTurboto)
 
+[paralleloeter](http://sourceforge.net/u/parallelloeter/)
+
 There are many other people who submitted patches to this project. Cannot list their names here, but a big thank you to them all.
