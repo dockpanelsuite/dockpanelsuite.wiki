@@ -8,7 +8,7 @@ A lot of contributors/maintainers have participated in this project.
 
 **Previous Contributors**
 
-[WeiFen Luo](https://sourceforge.net/users/weifenluo/)
+[WeiFen Luo](https://sourceforge.net/users/weifenluo/) Beijing, China
 
 [Steve Overton](https://sourceforge.net/users/spudcud/) Colorado Springs, USA
 
