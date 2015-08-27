@@ -1,0 +1,10 @@
+As the sample indicates, three themes are built in
+* VS 2003
+* VS 2005
+* VS 2012 Light
+
+Switching among them requires closing all dock contents, and then assigning a new theme object to `DockPanel.Theme` property. More details can be found in [this function](https://github.com/dockpanelsuite/dockpanelsuite/blob/master/DockSample/MainForm.cs#L151).
+
+To write a new theme, you can refer to the existing ones.
+
+Lex Li has [a few blog posts](https://blog.lextudio.com/category/dockpanel-suite/) on theming when he attempted to integrate the VS 2012 Light theme to the code base, which might get you started.
