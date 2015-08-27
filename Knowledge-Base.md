@@ -6,4 +6,4 @@
 
 **[100004 Explanation on issue tags](https://github.com/dockpanelsuite/dockpanelsuite/wiki/KB100004)**
 
-**[100005 Suggestions on pull requests](https://github.com/dockpanelsuite/dockpanelsuite/wiki/KB100005)
+**[100005 Suggestions on pull requests](https://github.com/dockpanelsuite/dockpanelsuite/wiki/KB100005)**
